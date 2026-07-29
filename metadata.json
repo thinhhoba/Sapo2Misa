@@ -1,6 +1,8 @@
 {
-  "name": "SAPO to MISA Reconciliation & Export System",
-  "description": "Hệ thống đối soát dữ liệu đơn hàng SAPO và sinh file Import bán hàng MISA",
+  "name": "Sapo2Misa",
+  "description": "Sapo to MISA Data Conversion and Sync Utility for Vietnamese Accounting & E-commerce",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
