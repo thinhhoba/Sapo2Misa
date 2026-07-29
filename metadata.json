@@ -1,0 +1,6 @@
+{
+  "name": "SAPO to MISA Reconciliation & Export System",
+  "description": "Hệ thống đối soát dữ liệu đơn hàng SAPO và sinh file Import bán hàng MISA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
